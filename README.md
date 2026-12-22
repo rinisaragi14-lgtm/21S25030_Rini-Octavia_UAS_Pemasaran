@@ -2,7 +2,7 @@
 
 Proyek UAS **21S2103 Pengantar Pemasaran**, S-1 Manajemen Rekayasa.
 
-**Penyusun:** Gabriel Cheril Situmorang (21S25021), kelas 12 MR 1
+**Penyusun:** Rini Octavia Saragi (21S25030), kelas 12 MR 2
 
 ## Pertanyaan riset
 1. Faktor makro dan industri apa yang membentuk peluang?
